@@ -5,19 +5,21 @@ Required libraries: pandas, Matplotlib, sklearn, rapidfuzz, tqdm, ollama, (requi
 To run:
 
 run
-  cnf_etl.py
+
+    cnf_etl.py
   
 then run
 
-  hammer_etl.py     #first change the line in the file: HAMMER_PRICE_HISTORY_PATH = "hammer-5-csv/hammer-4-raw-small.csv"
+    #first change the line in the file: HAMMER_PRICE_HISTORY_PATH = "hammer-5-csv/hammer-4-raw-small.csv"
+    hammer_etl.py     
 
 then run
 
-  fuzzy_match_etl.py
+    fuzzy_match_etl.py
   
 finally run
 
-  analysis.py
+    analysis.py
   
  
 
