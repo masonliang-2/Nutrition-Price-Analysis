@@ -10,7 +10,7 @@ run
   
 then run
 
-    #first change the line in the file: HAMMER_PRICE_HISTORY_PATH = "hammer-5-csv/hammer-4-raw-small.csv"
+    #for a demo version, first change the line in the file: HAMMER_PRICE_HISTORY_PATH = "hammer-5-csv/hammer-4-raw-small.csv"
     hammer_etl.py     
 
 then run
